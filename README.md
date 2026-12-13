@@ -1,12 +1,6 @@
-# My Interpretation of "AI Engineering: Building Applications with Foundation Models"
+# AI Engineering reading notes
 
-This repository contains my personal summaries, insights, and practical examples based on the book by Chip Huyen.  
-It is not a copy of the original work, but rather my own understanding and application of the concepts.
-
-<img width="384" alt="Screenshot 2025-06-21 at 4 38 24 PM" src="https://github.com/user-attachments/assets/bce10796-a552-4d9d-8fa5-44358e857920" />
-
-
-Image just for reference
+My chapter-by-chapter notes and examples from *AI Engineering* by Chip Huyen. This is a personal study companion, with my own summaries and takeaways.
 
 ## Table of Contents
 
@@ -29,4 +23,4 @@ All code and examples are my own, inspired by the book's concepts.
 ## Disclaimer
 
 This repository does not contain the original text of the book.  
-It is for educational and practical purposes only. 
+It is for educational and practical purposes only.
